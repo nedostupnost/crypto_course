@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+users_db.json
+system_params.json
