@@ -78,4 +78,4 @@ def short_num(num: int, length: int = 16) -> str:
     s = str(num)
     if len(s) <= length * 2:
         return s
-    return f"{s[:length]}...{s[-length:]} ({len(s)} цифр)"
+    return f"{s[:length]}...{s[-length:]} ({len(s)} цифр)" 

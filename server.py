@@ -164,4 +164,4 @@ class FiatShamirServer:
 
 
 if __name__ == "__main__":
-    FiatShamirServer().start()
+    FiatShamirServer().start() 
